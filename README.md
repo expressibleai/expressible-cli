@@ -244,6 +244,13 @@ my-task/
 
 The CLI is fully standalone and open source. [Expressible AI](https://expressible.ai) offers additional tooling for teams that need governance and managed deployment.
 
+### What's next?
+
+I'm working on expanding Expressible Distill with automated dataset discovery,
+adaptive learning, improved evaluation and a local visual interface.
+
+[Read about the direction of Expressible Distill and share your use case →](https://github.com/expressibleai/expressible-cli/discussions/14)
+
 ### Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
