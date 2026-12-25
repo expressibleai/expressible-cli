@@ -1,4 +1,4 @@
-# Expressible CLI
+# Expressible Distill | Local & Offline Text Classifier
 
 Train small, local text classifiers from labeled examples. No API keys, no cloud, no Python, no GPU. Your data never leaves your machine.
 
